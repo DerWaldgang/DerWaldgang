@@ -33,14 +33,6 @@ I build product-grade web apps end to end, from SSR frontends to Go services, an
   </tr>
 </table>
 
-### Projects
-
-| Project | About |
-| --- | --- |
-| [**claude-mountains**](https://github.com/DerWaldgang/claude-mountains-token-limit-plugin) | A Claude Code mod: a Caucasus panorama above the prompt with 5h / 7d usage limits, plus a matching VS Code theme |
-| [**rostman-tech**](https://github.com/DerWaldgang/rostman-tech) | USDT withdrawal dashboard on the Next.js 16 App Router, with tests · [live](https://rostman-tech.vercel.app) |
-| [**cinema**](https://github.com/DerWaldgang/nestJS-cinema-backend) | Fullstack cinema app: [NestJS API](https://github.com/DerWaldgang/nestJS-cinema-backend) and [Next.js client](https://github.com/DerWaldgang/nextJS-cinema-frontend) |
-
 ### Contact
 
 [Telegram](https://t.me/ze_blank) · [LinkedIn](https://www.linkedin.com/in/salambek-makhaev-bb1223253)
