@@ -5,8 +5,8 @@
 I build product-grade web apps end to end, from SSR frontends to Go services, and spend my spare time on tooling for AI coding agents.
 
 - **Now:** a high-load vertical video feed at a large streaming platform (SSR, gesture carousel, ads, performance)
-- **Side:** Claude Code plugins, skills and agent harnesses
-- **Learning:** system design, and how the browser runs code, from the CPU up to React Fiber
+- **Side:** AI plugins, skills and agent harnesses.
+- **Learning:** system design, ci/cd
 
 ### Stack
 
