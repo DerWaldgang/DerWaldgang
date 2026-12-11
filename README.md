@@ -1,6 +1,6 @@
 <h1>Salambek Makhaev</h1>
 
-**Software engineer** · TypeScript & Go · building with AI
+**Software engineer** · TypeScript & Go 
 
 I build product-grade web apps end to end, from SSR frontends to Go services, and spend my spare time on tooling for AI coding agents.
 
